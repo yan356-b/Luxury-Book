@@ -65,7 +65,7 @@ function showEmptyCart() {
         <h1>Your Shopping Cart</h1>
         <div class="empty-cart-message">
             <p>Your cart is empty</p>
-            <a href="/" class="continue-shopping">Continue Shopping</a>
+            <a href="" class="continue-shopping">Continue Shopping</a>
         </div>
     `;
     cartSummary.style.display = 'none';
