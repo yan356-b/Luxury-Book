@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="panier.css" />
+    <link
+      rel="shortcut icon"
+      href="images/ico/logo ico.png"
+      type="image/x-icon"
+    />
+    <title>Luxury Book Online Book Store</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-elements">
+        <a href="/"><h1 id="name">Luxury Book</h1></a>
+        <div class="navItems">
+          <div class="navOpt"><a id="home" href="/">Home</a></div>
+          <div class="navOpt"><a href="Categories.html">Categories</a></div>
+          <div class="navOpt"><a href="cart.html">Panier</a></div>
+        </div>
+        <button id="button" type="button" onclick="openLoginPage()">
+          Login
+        </button>
+        <div class="cart">
+          <a href="cart.html"
+            ><img src="images/shopping-cart.svg" title="Cart"
+          /></a>
+          <a href=""><img src="images/ico/heart.svg" title="wishlist" /></a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="secHero">
+        <div id="produitAchetes">
+          <h1>Your Shopping Cart</h1>
+          <div class="bookBuy">
+            <div class="buybookImg">
+              <img src="images/Abundance.jpg" alt="Abundance Book Cover" />
+            </div>
+            <div id="buybookInformations">
+              <div class="buybookInfo">
+                <h4 class="buybooktitle">Steve Jobs</h4>
+                <h5 class="buybookauteur">By Walter Isaacson</h5>
+              </div>
+              <div class="buybookprice">€25.00</div>
+              <div class="buybookquantCont">
+                <select aria-label="Quantité">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                </select>
+              </div>
+              <button class="removeBtn">Remove</button>
+            </div>
+          </div>
+          <div class="bookBuy">
+            <div class="buybookImg">
+              <img src="images/AnotherBook.jpg" alt="Another Book Cover" />
+            </div>
+            <div id="buybookInformations">
+              <div class="buybookInfo">
+                <h4 class="buybooktitle">Clean Code</h4>
+                <h5 class="buybookauteur">By Robert C. Martin</h5>
+              </div>
+              <div class="buybookprice">€30.00</div>
+              <div class="buybookquantCont">
+                <select aria-label="Quantité">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                </select>
+              </div>
+              <button class="removeBtn">Remove</button>
+            </div>
+          </div>
+          <div id="cartSummary">
+            <h3>Order Summary</h3>
+            <div class="summaryRow">
+              <span>Subtotal</span>
+              <span id="subtotal">€55.00</span>
+            </div>
+            <div class="summaryRow">
+              <span>Shipping</span>
+              <span id="shipping">€5.00</span>
+            </div>
+            <div class="summaryRow totalRow">
+              <span>Total</span>
+              <span id="total">€60.00</span>
+            </div>
+            <button id="checkoutBtn">Proceed to Checkout</button>
+          </div>
+        </div>
+        <div id="paiement">
+          <h2>Payment Options</h2>
+          <form id="paymentForm">
+            <label>
+              <input type="radio" name="payment" value="edahabia" checked />
+              Edahabia
+            </label>
+            <label>
+              <input type="radio" name="payment" value="cod" />
+              Cash on Delivery
+            </label>
+            <div id="edahabiaDetails">
+              <input type="text" placeholder="Edahabia Card Number" required pattern="[0-9]{16}" />
+            </div>
+            <div id="codDetails" style="display: none;">
+              <input type="tel" placeholder="Phone Number" required pattern="[0-9]{10}" />
+              <select id="wilaya" required>
+                <option value="">Select Wilaya</option>
+                <option value="adrar">Adrar</option>
+                <option value="chlef">Chlef</option>
+                <option value="laghouat">Laghouat</option>
+                <option value="oum_el_bouaghi">Oum El Bouaghi</option>
+                <option value="batna">Batna</option>
+                <option value="bejaia">Béjaïa</option>
+                <option value="biskra">Biskra</option>
+                <option value="bechar">Béchar</option>
+                <option value="blida">Blida</option>
+                <option value="bouira">Bouira</option>
+                <option value="tamanrasset">Tamanrasset</option>
+                <option value="tebessa">Tébessa</option>
+                <option value="tlemcen">Tlemcen</option>
+                <option value="tiaret">Tiaret</option>
+                <option value="tizi_ouzou">Tizi Ouzou</option>
+                <option value="alger">Alger</option>
+                <option value="djelfa">Djelfa</option>
+                <option value="jijel">Jijel</option>
+                <option value="setif">Sétif</option>
+                <option value="saida">Saïda</option>
+                <option value="skikda">Skikda</option>
+                <option value="sidi_bel_abbes">Sidi Bel Abbès</option>
+                <option value="annaba">Annaba</option>
+                <option value="guelma">Guelma</option>
+                <option value="constantine">Constantine</option>
+                <option value="medea">Médéa</option>
+                <option value="mostaganem">Mostaganem</option>
+                <option value="msila">M'Sila</option>
+                <option value="mascara">Mascara</option>
+                <option value="ouargla">Ouargla</option>
+                <option value="oran">Oran</option>
+                <option value="el_bayadh">El Bayadh</option>
+                <option value="illizi">Illizi</option>
+                <option value="bordj_bou_arreridj">Bordj Bou Arréridj</option>
+                <option value="boumerdes">Boumerdès</option>
+                <option value="el_tarf">El Tarf</option>
+                <option value="tindouf">Tindouf</option>
+                <option value="tissemsilt">Tissemsilt</option>
+                <option value="el_oued">El Oued</option>
+                <option value="khenchela">Khenchela</option>
+                <option value="souk_ahras">Souk Ahras</option>
+                <option value="tipaza">Tipaza</option>
+                <option value="mila">Mila</option>
+                <option value="ain_defla">Aïn Defla</option>
+                <option value="naama">Naâma</option>
+                <option value="ain_temouchent">Aïn Témouchent</option>
+                <option value="ghardaia">Ghardaïa</option>
+                <option value="relizane">Relizane</option>
+                <option value="timimoun">Timimoun</option>
+                <option value="bordj_badji_mokhtar">Bordj Badji Mokhtar</option>
+                <option value="ouled_djellal">Ouled Djellal</option>
+                <option value="beni_abbes">Béni Abbès</option>
+                <option value="in_salah">In Salah</option>
+                <option value="in_guezzam">In Guezzam</option>
+                <option value="touggourt">Touggourt</option>
+                <option value="djanet">Djanet</option>
+                <option value="el_m_ghair">El M'Ghair</option>
+                <option value="el_meniaa">El Meniaa</option>
+              </select>
+              <textarea placeholder="Detailed Address" required rows="3"></textarea>
+            </div>
+            <button type="submit">Order Now</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footeroptions">
+        <div id="footerInfo">
+          <a href="/">Home</a>
+          <a href="">About</a>
+          <a href="">Contact</a>
+          <a href="">Privacy</a>
+          <a href="">Help</a>
+          <div id="socialCont">
+            <a href="" class="socialIcon"
+              ><img src="images/ico/instagram.svg" alt="Instagram"
+            /></a>
+            <a href="" class="socialIcon"
+              ><img src="images/ico/facebook.svg" alt="Facebook"
+            /></a>
+          </div>
+          <div id="mapCont">
+            <iframe
+              title="map"
+              id="mapId"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d980.2017338154093!2d4.054777583143902!3d36.69627584318798!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128dc816c66438fb%3A0x390274960dacce78!2sD%C3%A9partement%20d&#39;Informatique%2C%20UMTO!5e1!3m2!1sen!2sdz!4v1743873514189!5m2!1sen!2sdz"
+              frameborder="0"
+              >Location on Maps</iframe
+            >
+          </div>
+        </div>
+        <div id="logor">
+          <h1 id="ftrlogo">Luxury Book ® 2026</h1>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+    <script>
+  document.querySelectorAll('input[name="payment"]').forEach(function(el) {
+    el.addEventListener('change', function() {
+      // On affiche les détails Edahabia si on choisit 'edahabia', sinon on affiche COD
+      document.getElementById('edahabiaDetails').style.display = 
+        (this.value === 'edahabia') ? 'block' : 'none';
+      document.getElementById('codDetails').style.display = 
+        (this.value === 'cod') ? 'block' : 'none';
+    });
+  });
+</script>
+  </body>
+</html>

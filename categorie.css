@@ -1,0 +1,105 @@
+.sideNav{   
+    border-right: 1px solid #eee; 
+    height: 50vw;
+    margin-left: 2vw;
+    width: 16vw;
+}
+.mainCatpanel{
+   width: 80vw;
+    margin-right: 2vw;
+    height: 50vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+main{
+    display: flex;
+    justify-content: center;
+}
+.herocat{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.herocat2{
+    display: flex;
+}
+.categorieTitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1vw;
+    width: 50%;
+}
+h5{
+    font-size: 2vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.mainCatpanel{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+.mainCatpanel h2{
+    font-size: 3rem;
+    color: #113959;
+    font-family: 'Segoe UI', serif;
+    font-weight: 300;
+}
+.categorieBooks{
+    width: 90%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    
+}
+.categorieBook{
+    width: 12vw;
+    height: 30%;
+    margin: 1vw;
+    margin: 2vw;
+}
+.catbookimg{
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.catbooktitle ,.catbookauthor{
+    font-size: 1vw;
+    color: black;
+    font-weight: 300;
+    font-family: serif;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 10vw;
+    display: inline-block;
+}
+.catbookauthor{
+    font-size: 0.8vw;
+}
+.sideNav{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1vw;
+    margin: 2vw;
+    font-family: serif;
+}
+.sideNav li{
+   margin: 1.5vw 0;
+    list-style: none;
+}
+.sideNav a{
+   color: #113959; /* Ton bleu nuit */
+    text-decoration: none;
+    font-size: 1vw;
+    transition: 0.3s;
+}
